@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barra de Navegación </title>
+    <style>
+        :root {
+            --color-fondo-header: #f8e8d8; /* Color beige/crema claro */
+            --color-fondo-navbar: #337ab7; /* Azul oscuro/marino, similar al de la imagen */
+            --color-texto-navbar: white; /* Texto blanco para la barra */
+            --color-texto-titulo: #337ab7; /* Azul para el título */
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: white;
+        }
+        .header {
+            background-color: var(--color-fondo-header);
+            padding: 40px 20px;
+        }
+
+        .header h1 {
+            color: var(--color-texto-titulo);
+            margin: 0;
+            font-size: 36px;
+        }
+
+        .navbar {
+            background-color: var(--color-fondo-navbar);
+            overflow: hidden;
+            display: flex;
+            justify-content: flex-start; /* Alinear los enlaces al inicio */
+        }
+
+        .navbar a {
+            display: block;
+            color: var(--color-texto-navbar);
+            text-align: center;
+            padding: 15px 15px; /* Ajuste para que se vea similar a la imagen */
+            text-decoration: none;
+            font-size: 14px; /* Tamaño de fuente ligeramente más pequeño */
+            transition: background-color 0.3s;
+        }
+
+        .navbar a:hover {
+            background-color: rgba(255, 255, 255, 0.2); /* Un ligero cambio al pasar el mouse */
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Practicas JavaScript</h1>
+    </div>
+    <div class="navbar">
+        <a href="funciones.html">Funciones</a>
+        <a href="DOM.html">DOM</a>
+        <a href="css.html">Estilos/CSS</a>
+        <a href="eventos.html">Eventos</a>
+        <a href="windows.html">(Windows)</a>
+        <a href="consola.html">Consola </a>
+        <a href="location.html">Location</a>
+    </div>
+
+    <div style="padding: 20px;">
+        <p>Haz clic en cada opción de la barra para navegar a los diferentes ejemplos.</p>
+    </div>
+
+</body>
+</html>
